@@ -1,0 +1,42 @@
+[
+  {
+    "id": "CL001",
+    "category": "SLA / Uptime Commitment",
+    "clause_text": "Vendor shall maintain a minimum system uptime of 99.5% measured monthly. Failure to meet this threshold entitles the client to a service credit of 5% of monthly fees for each 0.5% shortfall below the commitment."
+  },
+  {
+    "id": "CL002",
+    "category": "Liability Cap",
+    "clause_text": "Vendor's total liability under this agreement shall not exceed an amount equal to 12 months of fees paid under this contract, except in cases of gross negligence or willful misconduct."
+  },
+  {
+    "id": "CL003",
+    "category": "Renewal Notice Period",
+    "clause_text": "This agreement shall auto-renew for successive 12-month terms unless either party provides written notice of non-renewal at least 60 days prior to the end of the then-current term."
+  },
+  {
+    "id": "CL004",
+    "category": "Termination for Convenience",
+    "clause_text": "Either party may terminate this agreement for convenience by providing at least 90 days' written notice to the other party, without penalty."
+  },
+  {
+    "id": "CL005",
+    "category": "Penalty / Late Delivery",
+    "clause_text": "For each week of delay beyond the agreed delivery milestone, Vendor shall pay a penalty of 1% of the total project value, up to a maximum of 10%."
+  },
+  {
+    "id": "CL006",
+    "category": "Data Protection / Confidentiality",
+    "clause_text": "Vendor shall implement industry-standard data protection measures compliant with applicable data privacy laws (e.g., DPDP Act, GDPR) and shall not disclose confidential information to third parties without prior written consent."
+  },
+  {
+    "id": "CL007",
+    "category": "Payment Terms",
+    "clause_text": "Client shall remit payment within 30 days of receipt of a valid invoice. Late payments shall accrue interest at 1.5% per month."
+  },
+  {
+    "id": "CL008",
+    "category": "Indemnification",
+    "clause_text": "Vendor shall indemnify and hold harmless the Client from any third-party claims arising out of Vendor's breach of this agreement, negligence, or infringement of intellectual property rights."
+  }
+]

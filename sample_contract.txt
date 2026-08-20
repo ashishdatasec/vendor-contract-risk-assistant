@@ -1,0 +1,25 @@
+VENDOR SERVICES AGREEMENT (Sample Contract for Testing)
+
+Clause 1 - Service Availability
+The Vendor guarantees that the platform shall be available 97% of the time each calendar month. In case of shortfall, no service credit shall be issued for the first occurrence in any quarter.
+
+Clause 2 - Limitation of Liability
+The Vendor's total liability arising out of this agreement, whether in contract, tort, or otherwise, shall not exceed an amount equal to twenty-four (24) months of fees paid by the Client under this agreement.
+
+Clause 3 - Term and Renewal
+This Agreement shall automatically renew for successive twelve (12) month periods unless either Party provides written notice of non-renewal at least fifteen (15) days prior to expiration of the then-current term.
+
+Clause 4 - Termination
+Either Party may terminate this Agreement for convenience upon providing fifteen (15) days prior written notice to the other Party.
+
+Clause 5 - Delay Penalty
+If the Vendor fails to deliver any agreed milestone on the scheduled date, the Vendor shall pay to the Client a penalty of 0.25% of the milestone value for each week of delay, capped at 5% of the total milestone value.
+
+Clause 6 - Data Security
+The Vendor shall take reasonable measures to safeguard Client data and shall inform the Client of any data breach within a reasonable time frame.
+
+Clause 7 - Payment Terms
+The Client shall pay all valid invoices within forty-five (45) days of the invoice date.
+
+Clause 8 - Indemnification
+The Vendor shall indemnify the Client against direct damages arising from the Vendor's breach of this Agreement.

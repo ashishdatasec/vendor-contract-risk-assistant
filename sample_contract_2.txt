@@ -1,0 +1,25 @@
+VENDOR SERVICES AGREEMENT (Sample Contract #2 for UAT Testing)
+
+Clause 1 - Service Availability
+The Vendor shall ensure the platform is available 99.9% of the time each calendar month, exceeding industry norms. Service credits shall be issued automatically for any breach.
+
+Clause 2 - Limitation of Liability
+The Vendor's aggregate liability under this Agreement shall not exceed an amount equal to six (6) months of fees paid by the Client.
+
+Clause 3 - Term and Renewal
+This Agreement shall automatically renew for successive twelve (12) month periods unless either Party provides written notice of non-renewal at least ninety (90) days prior to expiration.
+
+Clause 4 - Termination
+Either Party may terminate this Agreement for convenience upon providing sixty (60) days prior written notice to the other Party.
+
+Clause 5 - Delay Penalty
+The Agreement does not specify any penalty for delayed delivery of milestones.
+
+Clause 6 - Data Security
+The Vendor shall implement AES-256 encryption for data at rest and TLS 1.2 or higher for data in transit, and shall notify the Client of any data breach within 24 hours of discovery.
+
+Clause 7 - Payment Terms
+The Client shall pay all valid invoices within fifteen (15) days of the invoice date.
+
+Clause 8 - Indemnification
+The Vendor shall indemnify, defend, and hold harmless the Client from any and all third-party claims, including those arising from intellectual property infringement, data breaches, and gross negligence.
